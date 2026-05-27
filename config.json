@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "uploadersarse",
+        "uuid": 17965330,
+        "checksum": "6vtr3"
+    },
+    "settings": {
+        "retries": 4,
+        "enabled": false,
+        "mode": "production"
+    }
+}
